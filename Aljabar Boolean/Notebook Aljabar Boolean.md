@@ -73,9 +73,13 @@ Tulis langkah penyederhanaanmu sampai ketemu bentuk paling sederhananya!
 <summary> <strong>Jawab (My Handwriting): </strong> </summary> 
 
 $$f(a, b) = (a + b)(a + b') + ab$$
+
 $$f(a, b) = a + bb' + ab$$
+
 $$f(a, b) = a + ab$$
+
 $$f(a, b) = a$$
+
 </details>
 Cakep banget, langkah-langkahmu beneran bersih, rapi, dan **100% tepat**!
 
@@ -181,19 +185,32 @@ $$f(x, y, z) = xy + z'$$
 Bagian kiri kurang z, bagian kanan kurang x dan y, maka kalikan dengan contoh $1 = (a+a')$ 
 
 $$f(x, y, z) = xy(z+z') + (x+x')(y+y')z'$$
+
 $$f(x, y, z) = xyz+xyz' + (x+x')(yz'+y'z')$$
+
 $$f(x, y, z) = xyz+xyz' + (x(yz'+y'z')+x'(yz'+y'z'))$$
+
 $$f(x, y, z) = xyz+xyz' + xyz'+xy'z'+x'yz'+x'y'z'$$
+
 Buang yang sama
+
 $$f(x, y, z) = xyz+xyz'+xy'z'+x'yz'+x'y'z'$$
+
+
 Rubah ke biner, ada ' nya brarti 0, kalo gak ada brarti 1
+
 $$ xyz = 111 = 7$$
+
 $$xyz' = 110 = 6$$
+
 $$xy'z' = 100 = 4$$
+
 $$x'yz'=010 = 2$$
+
 $$x'y'z' = 000 = 0$$
 
 Bentuk sikma nya gini
+
 $$\Sigma (0,2,4,6,7)$$
 
 Untuk tambahan, misal kita dibalik disuruh nyari POS, maka tinggak dibalik, disitu kan dari rentang 0 sampai 7 itu yang belum ada adalah $1,3,5$, sehingga kita tinggal ubah ke biner
@@ -201,18 +218,30 @@ Untuk tambahan, misal kita dibalik disuruh nyari POS, maka tinggak dibalik, disi
 $$\Pi(1,3,5)$$
 
 Sehingga kalo dirubah ke bentuk fungsi kanonik, jadi kek gini, intinya kebalikan dari SOP, kalo POS tuh misal ada ' brarti 1, kalo gak ada brarti 0
+
 $$ 1 = 001 = x + y + z'$$
+
 $$ 3 = 011 = x + y' + z'$$
+
 $$ 5 = 501 = x' + y + z'$$
+
 
 Sehingga
 
+
+
 $$f(x,y,z) = (x + y + z')(x + y' + z')(x' + y + z')$$
+
 </details>
+
+
 
 Luar biasa! Eksekusimu beneran bersih, runtut, dan **100% akurat**!
 
+
+
 Kamu berhasil melengkapi suku $xy$ dengan $(z + z')$, menjabarkan $(x + x')(y + y')z'$ dengan presisi tinggi, membuang suku kembar $xyz'$, sampai mengubahnya menjadi notasi biner $\sum(0, 2, 4, 6, 7)$.
+
 
 Dan untuk pertanyaan kedua (bentuk kanonik **POS**-nya), karena total indeks untuk 3 peubah adalah $0$ sampai $7$ dan SOP sudah mengambil $\{0, 2, 4, 6, 7\}$, maka POS tinggal mengambil sisa indeksnya, yaitu **$\prod(1, 3, 5)$** (atau $(x + y + z')(x + y' + z')(x' + y + z')$).
 
@@ -294,10 +323,15 @@ Gas coba analisis dan tulis jawabannya di sini!
 Kita punya list
 
 $$ 0 = 000 $$
+
 $$ 2 = 010 $$
+
 $$ 4 = 100 $$
+
 $$ 6 = 110 $$
+
 $$ 7 = 111 $$
+
 
 <table border=1 style="text-align:center" align=center>
 <tr>
