@@ -376,7 +376,7 @@ Pemetaan tabel K-Map, pemahaman konsep menggulung (*wrap-around*) antar tepi, hi
 
 Ini adalah puncak aplikasi Aljabar Boolean di perangkat keras komputer (tepatnya di dalam unit **ALU / Arithmetic Logic Unit** prosesor):
 
-* **1. Half Adder (Penjumlah Setengah — 2 Input: $A, B$):**
+**1. Half Adder (Penjumlah Setengah — 2 Input: $A, B$):**
 * Menjumlahkan 2 bit tanpa membawa sisa (*carry*) dari kolom sebelumnya.
 
 
@@ -388,7 +388,7 @@ Ini adalah puncak aplikasi Aljabar Boolean di perangkat keras komputer (tepatnya
 
 
 
-* **2. Full Adder (Penjumlah Penuh — 3 Input: $A, B, C_{\text{in}}$):**
+**2. Full Adder (Penjumlah Penuh — 3 Input: $A, B, C_{\text{in}}$):**
 * Dipakai untuk menjumlahkan bit-bit di tengah yang menerima *carry-in* ($C_{\text{in}}$) dari penjumlahan bit sebelumnya.
 
 
@@ -400,13 +400,13 @@ Ini adalah puncak aplikasi Aljabar Boolean di perangkat keras komputer (tepatnya
 
 
 
-* **3. Ripple Carry Adder (RCA):**
+**3. Ripple Carry Adder (RCA):**
 * Menggabungkan $n$ buah Full Adder (atau 1 Half Adder di bit paling kanan + sisanya Full Adder) secara berantai untuk menjumlahkan bilangan biner banyak bit (misal 4-bit atau 8-bit), di mana $C_{\text{out}}$ dari satu blok masuk menjadi $C_{\text{in}}$ blok berikutnya.
 
 
 
 
-* **4. Half Subtractor & Full Subtractor:**
+**4. Half Subtractor & Full Subtractor:**
 * Prinsipnya mirip Adder, bedanya menghasilkan **Result/Difference ($R$)** dan pinjaman **Borrow ($B_{\text{out}}$)**.
 
 
@@ -425,4 +425,20 @@ Untuk memastikan kamu benar-benar menguasai seluruh rangkaian materi TM9 dan TM1
 1. Sebuah rangkaian **Full Adder** menerima input $A = 1$, $B = 1$, dan $C_{\text{in}} = 1$. Berapa nilai output **Sum ($S$)** dan **Carry-out ($C_{\text{out}}$)**-nya?
 2. Untuk membangun rangkaian **4-bit Ripple Carry Adder** seperti pada Slide 39 TM10 (menggunakan 1 Half Adder di posisi bit ke-0 dan sisanya Full Adder), berapa total gerbang **XOR** dan gerbang **AND** yang dibutuhkan di seluruh rangkaian tersebut?
 
-Gas selesaikan tantangan terakhir ini!
+<details>
+<summary>My Handwriting</summary>
+
+Nomor 1
+$$ S_{FA} = (A \oplus B) \oplus C_{in} = (1 \oplus 1) \oplus 1 = 0 \oplus 1 = 1$$
+
+$$ C_{out} = (AB) + (C_{in} (A \oplus B)) = (1\cdot1) + (1\cdot(1\oplus1)) = 1$$
+Nomor 2
+
+Woilah ini sebenernya cuma penjumlahan sama pengurangan biasa kok, tapi dalam biner, dan istilahnya dibuat susah loh ya, contoh nih
+
+$$ 1010 + 0110 = 10000 $$
+
+Ya gitu doang, kek kalo kita kan angkanya mentok di 0-9, sedangkan biner cuma 1-0, yaudah nomor 2 kujawab
+
+Kita butuh 1 Half Adder dan 3 Full Adder, sehingga Half Adder butuh 1 XOR dan 1 AND, dan satu Full Adder butuh 2 AND, 2 XOR, dan 1 OR. Brarti butuh 7 AND dan 7 XOR
+</details>
